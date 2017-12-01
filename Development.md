@@ -1,8 +1,18 @@
 # Entity
 
+## RowSeat
+* RowSeatId
+* Row No
+
+## ColumnSeat
+* ColumnSeatId
+* Column No
+
+
 ## Seat
 * SeatId
-* Row
-* Column
+* RowSeatId
+* ColumnSeatId
 * Line
 * Status
+
