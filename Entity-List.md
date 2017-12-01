@@ -17,5 +17,5 @@ All the entities for usher seat that also represent the usher seat database stru
 * SeatId
 * RowSeatId
 * ColumnSeatId
-* SeatOrderid
+* SeatOrderId
 * Status
