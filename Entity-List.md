@@ -9,10 +9,13 @@ All the entities for usher seat that also represent the usher seat database stru
 * ColumnSeatId
 * Column No
 
+## SeatOrder
+* SeatOrderId
+* Seat Order No
 
 ## Seat
 * SeatId
 * RowSeatId
 * ColumnSeatId
-* Line
+* SeatOrderid
 * Status
